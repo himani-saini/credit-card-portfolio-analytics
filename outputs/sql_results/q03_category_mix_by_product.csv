@@ -1,0 +1,61 @@
+card_product,merchant_category,spend_lakh_inr,share_of_product_pct,category_rank
+Gold Charge,Online Shopping,2913.0,19.8,1
+Gold Charge,Groceries & Supermarkets,1996.2,13.5,2
+Gold Charge,Travel - Airlines,1567.8,10.6,3
+Gold Charge,Dining,1548.3,10.5,4
+Gold Charge,Utilities & Bills,1261.4,8.6,5
+Gold Charge,Electronics,1121.1,7.6,6
+Gold Charge,Travel - Hotels,1027.1,7.0,7
+Gold Charge,Fashion & Apparel,1019.6,6.9,8
+Gold Charge,Fuel,830.6,5.6,9
+Gold Charge,Education,661.9,4.5,10
+Gold Charge,Entertainment,414.5,2.8,11
+Gold Charge,Health & Pharmacy,377.3,2.6,12
+Membership Rewards,Online Shopping,3295.2,19.8,1
+Membership Rewards,Groceries & Supermarkets,2252.8,13.5,2
+Membership Rewards,Dining,1765.1,10.6,3
+Membership Rewards,Travel - Airlines,1754.8,10.5,4
+Membership Rewards,Utilities & Bills,1422.5,8.5,5
+Membership Rewards,Electronics,1258.2,7.6,6
+Membership Rewards,Travel - Hotels,1178.6,7.1,7
+Membership Rewards,Fashion & Apparel,1140.9,6.9,8
+Membership Rewards,Fuel,934.6,5.6,9
+Membership Rewards,Education,743.0,4.5,10
+Membership Rewards,Entertainment,477.3,2.9,11
+Membership Rewards,Health & Pharmacy,432.1,2.6,12
+Platinum Charge,Travel - Airlines,2336.1,21.0,1
+Platinum Charge,Online Shopping,1706.6,15.4,2
+Platinum Charge,Travel - Hotels,1598.0,14.4,3
+Platinum Charge,Groceries & Supermarkets,1169.1,10.5,4
+Platinum Charge,Dining,908.2,8.2,5
+Platinum Charge,Utilities & Bills,763.8,6.9,6
+Platinum Charge,Electronics,684.2,6.2,7
+Platinum Charge,Fashion & Apparel,609.1,5.5,8
+Platinum Charge,Fuel,496.4,4.5,9
+Platinum Charge,Education,364.2,3.3,10
+Platinum Charge,Entertainment,247.8,2.2,11
+Platinum Charge,Health & Pharmacy,230.4,2.1,12
+Platinum Travel,Travel - Airlines,4706.6,21.3,1
+Platinum Travel,Online Shopping,3393.2,15.3,2
+Platinum Travel,Travel - Hotels,3214.3,14.5,3
+Platinum Travel,Groceries & Supermarkets,2330.6,10.5,4
+Platinum Travel,Dining,1850.1,8.4,5
+Platinum Travel,Utilities & Bills,1495.1,6.8,6
+Platinum Travel,Electronics,1317.8,6.0,7
+Platinum Travel,Fashion & Apparel,1185.4,5.4,8
+Platinum Travel,Fuel,976.5,4.4,9
+Platinum Travel,Education,723.3,3.3,10
+Platinum Travel,Entertainment,492.0,2.2,11
+Platinum Travel,Health & Pharmacy,452.5,2.0,12
+SmartEarn,Online Shopping,1631.9,19.7,1
+SmartEarn,Groceries & Supermarkets,1109.8,13.4,2
+SmartEarn,Dining,881.2,10.7,3
+SmartEarn,Travel - Airlines,852.1,10.3,4
+SmartEarn,Utilities & Bills,699.1,8.5,5
+SmartEarn,Electronics,637.8,7.7,6
+SmartEarn,Travel - Hotels,591.0,7.2,7
+SmartEarn,Fashion & Apparel,573.9,6.9,8
+SmartEarn,Fuel,468.4,5.7,9
+SmartEarn,Education,357.2,4.3,10
+SmartEarn,Entertainment,239.3,2.9,11
+SmartEarn,Health & Pharmacy,223.0,2.7,12

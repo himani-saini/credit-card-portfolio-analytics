@@ -1,0 +1,37 @@
+tenure_band,autopay,card_product,members,attrition_pct
+0-12m,No autopay,Gold Charge,169,11.8
+0-12m,No autopay,Platinum Travel,264,11.7
+13-36m,Autopay,Platinum Charge,114,10.5
+0-12m,Autopay,Platinum Travel,222,10.4
+0-12m,Autopay,Gold Charge,116,10.3
+0-12m,Autopay,Membership Rewards,209,10.0
+13-36m,No autopay,Platinum Charge,162,9.9
+0-12m,No autopay,Membership Rewards,344,9.9
+0-12m,No autopay,SmartEarn,244,9.8
+37-72m,No autopay,Platinum Charge,102,8.8
+13-36m,No autopay,Membership Rewards,930,8.7
+13-36m,No autopay,Gold Charge,451,8.0
+13-36m,Autopay,Platinum Travel,557,7.9
+13-36m,No autopay,Platinum Travel,775,7.9
+13-36m,Autopay,SmartEarn,507,6.9
+0-12m,Autopay,SmartEarn,196,6.6
+37-72m,No autopay,Gold Charge,326,6.1
+13-36m,No autopay,SmartEarn,802,6.0
+72m+,No autopay,Platinum Travel,153,5.9
+13-36m,Autopay,Gold Charge,329,5.8
+37-72m,No autopay,Membership Rewards,635,5.4
+37-72m,Autopay,Platinum Charge,79,5.1
+37-72m,No autopay,SmartEarn,546,4.9
+37-72m,Autopay,Gold Charge,247,4.9
+37-72m,Autopay,SmartEarn,392,4.6
+13-36m,Autopay,Membership Rewards,711,4.4
+37-72m,Autopay,Membership Rewards,470,4.0
+72m+,Autopay,Gold Charge,85,3.5
+72m+,Autopay,Platinum Travel,117,3.4
+72m+,No autopay,SmartEarn,152,3.3
+37-72m,No autopay,Platinum Travel,540,3.3
+72m+,No autopay,Membership Rewards,182,3.3
+37-72m,Autopay,Platinum Travel,376,3.2
+72m+,Autopay,SmartEarn,102,2.0
+72m+,Autopay,Membership Rewards,142,1.4
+72m+,No autopay,Gold Charge,106,0.9

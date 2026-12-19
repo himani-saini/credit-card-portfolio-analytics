@@ -1,0 +1,9 @@
+from_bucket,to_bucket,accounts,roll_pct
+0 Current,0 Current,101301,98.2
+0 Current,1 30 DPD,1866,1.8
+1 30 DPD,0 Current,1525,83.6
+1 30 DPD,2 60 DPD,299,16.4
+2 60 DPD,0 Current,53,28.0
+2 60 DPD,3 90+ DPD,136,72.0
+3 90+ DPD,0 Current,19,27.9
+3 90+ DPD,3 90+ DPD,49,72.1
